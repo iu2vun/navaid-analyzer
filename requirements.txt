@@ -1,0 +1,5 @@
+numpy
+scipy
+PySide6
+pyqtgraph
+pyadi-iio
